@@ -1,0 +1,306 @@
+/**
+Theme Name: Astra
+Theme URI: https://wpastra.com/
+Author: Brainstorm Force
+Author URI: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+Description: The Astra WordPress theme is lightning-fast and highly customizable. It has over 1 million downloads and the only theme in the world with 5,700+ five-star reviews! It’s ideal for professional web designers, solopreneurs, small businesses, eCommerce, membership sites and any type of website. It offers special features and templates so it works perfectly with all page builders like Spectra, Elementor, Beaver Builder, etc. Fast performance, clean code, mobile-first design and schema markup are all built-in, making the theme exceptionally SEO-friendly. It’s fully compatible with WooCommerce, SureCart and other eCommerce plugins and comes with lots of store-friendly features and templates. Astra also provides expert support for free users. A dedicated team of fully trained WordPress experts are on hand to help with every aspect of the theme. Try the live demo of Astra: https://zipwp.org/themes/astra/
+Version: 4.11.8
+Requires at least: 5.3
+WC requires at least: 3.0
+WC tested up to: 9.6
+Tested up to: 6.8
+Requires PHP: 5.3
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: astra
+Domain Path: /languages
+Tags: custom-menu, custom-logo, entertainment, one-column, two-columns, left-sidebar, e-commerce, right-sidebar, custom-colors, editor-style, featured-images, full-width-template, microformats, post-formats, rtl-language-support, theme-options, threaded-comments, translation-ready, blog
+AMP: true
+
+Astra WordPress Theme, Copyright 2020 WPAstra.
+Astra is distributed under the terms of the GNU GPL.
+
+Astra is based on Underscores https://underscores.me/, (C) 2012-2020 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+
+Normalizing styles have been helped along thanks to the fine work of.
+Nicolas Gallagher and Jonathan Neal https://necolas.github.com/normalize.css/
+
+Astra icon font is based on IcoMoon-Free vector icon by Keyamoon.
+IcoMoon-Free vector icon distributed under terms of CC BY 4.0 or GPL. (https://creativecommons.org/licenses/by/4.0/ or https://www.gnu.org/licenses/gpl.html)
+Source: http://keyamoon.com/
+
+Flexibility is a JavaScript polyfill for Flexbox By Jonathan Neal, 10up. (https://github.com/jonathantneal/flexibility)
+Licensed under MIT ( https://github.com/jonathantneal/flexibility/blob/master/LICENSE.md )
+
+Screenshot image is a collage of actual sites created using the Astra WordPress Theme.
+
+Icons used in the Screenshot image are all licensed under Creative Commons ( CC BY 4.0 ) License ( https://fontawesome.com/license/free )
+https://fontawesome.com/v5.15/icons/store?style=solid
+https://fontawesome.com/v5.15/icons/shopping-cart?style=solid
+https://fontawesome.com/v5.15/icons/pen-square?style=solid
+https://fontawesome.com/v5.15/icons/user-tie?style=solid
+https://fontawesome.com/v5.15/icons/user-tie?style=solid
+
+Illustrations used in the Screenshot images are all licensed under Creative Commons ( CC0 ) License ( https://gumroad.com/l/humaaans )
+https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/standing-24.png
+https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/sitting-2.png
+
+Hand-drawn illustrations used are created by Brainstorm Force and released under Creative Commons ( CC0 ) License.
+https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/girl-with-image-container.png
+https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/boy-with-code-container.png
+https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/web-browser.png
+
+The same site as screenshot can be imported from here https://websitedemos.net/web-design-agency-08/.
+
+For more information, refer to this document on how to create a page like in the screenshot - https://wpastra.com/docs/replicating-the-screenshot/.
+
+Astra default breadcrumb is based on Breadcrumb Trail by Justin Tadlock. (https://github.com/justintadlock/breadcrumb-trail)
+Breadcrumb Trail is distributed under the terms of the GNU GPL v2 or later.
+
+Astra local fonts feature is based on Webfonts Loader by WordPress Themes Team (WPTT). (https://github.com/WPTT/webfont-loader)
+Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE )
+
+/* Note: The CSS files are loaded from assets/css/ folder. */
+.pdf-upload-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: 15px; */
+    padding: 40px;
+    background: #fff;
+    /* border: 2px dashed #ccc; */
+    /* border-radius: 10px; */
+    max-width: 1140px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Hide the original file input */
+.pdf-upload-form input[type="file"] {
+    display: none;
+}
+
+/* Custom label as button */
+.custom-file-label {
+    display: inline-block;
+    padding: 25px 25px;
+    background-color: #6E65C7!important;
+    color: white;
+    border-radius: 5px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.custom-file-label:hover {
+    background-color:#7d7ff1!important;
+}
+
+/* Next button */
+.next-btn {
+    padding: 10px 25px;
+    background-color: #6E65C7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.next-btn:hover {
+    background-color:#7d7ff1;
+}
+
+/* Selected file names */
+.file-names {
+    font-size: 14px;
+    color: #555;
+    text-align: center;
+    margin: 10px;
+}
+
+.elementor-element-42ef9ce .elementor-icon svg {
+    fill: #6E65C7!important;
+}
+
+
+/* merge_after_upload page */
+.pdf-container {
+    max-width: 600px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.pdf-list {
+    border: 2px dashed #ccc;
+    padding: 15px;
+    min-height: 80px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.pdf-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+.pdf-item:last-child { border-bottom: none; }
+.remove-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+.add-btn {
+    display: inline-block;
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.merge-btn {
+    display: block;
+    width: 60%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    /* margin-top: 10px; */
+    cursor: pointer;
+}
+.merge-download-btn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     max-width: 1140px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+
+.pdf-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f9f9f9;
+    padding: 6px 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.pdf-name {
+    flex: 1;
+    font-size: 14px;
+}
+
+.remove-btn {
+    display: inline-block;
+    background: #ff4d4d;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 18px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.remove-btn:hover {
+    background: #cc0000;
+}
+
+
+
+.pdf-upload-form, 
+.merge-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 40px;
+    max-width: 1140px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+.merge-actions .file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+        .custom-file-label { display:inline-block; margin:10px 0; padding:8px 12px; background:#f2f2f2; border-radius:8px; cursor:pointer; }
+        .next-btn,  .merge-btn { 
+            padding:10px 16px;
+             border:0;
+              border-radius:8px;
+               cursor:pointer;
+               
+             }
+            
+        .next-btn {
+             background:#2f6fed; 
+             color:#fff; 
+            }
+            .back-btn-div .back-btn{
+                padding:10px 16px;
+                background-color: #6E65C7;
+                width: 40px;
+                color: white;
+                width: 100px;
+               }
+               .add_more_section{
+                margin-top: 20px;
+                text-align: center;
+               }
+                .add-more-btn{
+                    display: inline-block; /* width auto */
+                    padding: 10px 20px;
+                    background-color: #6E65C7;
+                    color: #fff;
+                    border: none;
+                    border-radius: 5px;
+                    font-size: 16px;
+                    cursor: pointer;
+
+             }
+                 .back-btn-div{
+                    width: 100%;
+                 }
+                 .upload_files{
+                    padding: 30px;
+                 }
+        
+        .merge-btn {
+          background-color: #6E65C7;
+          color:#fff; 
+            }
+        .back-btn { background:#ddd; }
+        .file-names { font-size:14px; color:#444; margin-bottom:10px; }
+        .uploaded-files .file-item {
+             padding:6px 0;
+              border-bottom:1px dashed #eee; 
+              
+            }
+            .files_uploded{
+                border: 1px dashed black;
+                width: 100%;
+                padding:20px;
+                
+            }
+          
