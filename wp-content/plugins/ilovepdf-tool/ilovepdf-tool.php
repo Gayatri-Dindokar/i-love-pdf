@@ -232,7 +232,7 @@ function ilovepdf_merge_page_shortcode() {
     ob_start(); ?>
 <div class="merge-actions">
     <div class="back-btn-div">
-     <p><a href="<?php echo esc_url($back_url); ?>" class="back-btn">← Back</a></p>
+     <p><a href="javascript:history.back()" class="back-btn">← Back</a></p>
     </div>
     <h3 class="upload_files">Uploaded Files</h3>
     <?php if (!empty($_SESSION['uploaded_pdfs'])): ?>
